@@ -113,11 +113,14 @@ void testaDatum();
 void automattestaVaxel4();
 void provaVaxel4();
 
+//Kap 22
+void testaCinString();
+void testaCinInt();
+void provaFlyttalFranUppmaning();
+
 
 int main(){
     cout << "Labbar från kompendiet!" << endl << endl;
-    automattestaVaxel4();
-    cout << endl;
-    provaVaxel4();
+    provaFlyttalFranUppmaning();
     return 0;
 }
