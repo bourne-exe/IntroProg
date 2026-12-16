@@ -20,6 +20,7 @@ add_executable(IntroProg main.cpp
     kap14vektorer.cpp
     kap15Structar.cpp
     kap22experimentMedCin.cpp
+    kap20ArrOchString.cpp
 )
 
 include(GNUInstallDirs)
