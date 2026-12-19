@@ -124,9 +124,10 @@ void provaFlyttalFranUppmaning();
 //Exercises
 void ritaFylldTriangel(int sidLangd);
 void testascore();
+void testaBaklanges(const string& str);
 
 int main(){
     cout << "Labbar från kompendiet!" << endl << endl;
-    testascore();
+    testaBaklanges(" hej snopp ");
     return 0;
 }
