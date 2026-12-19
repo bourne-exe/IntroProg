@@ -121,9 +121,12 @@ void testaCinString();
 void testaCinInt();
 void provaFlyttalFranUppmaning();
 
+//Exercises
+void ritaFylldTriangel(int sidLangd);
+void testascore();
 
 int main(){
     cout << "Labbar från kompendiet!" << endl << endl;
-    testaSize();
+    testascore();
     return 0;
 }
