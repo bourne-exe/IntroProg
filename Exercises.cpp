@@ -90,3 +90,46 @@ Klockslag klockslagFranMinuter(int antalMinuter){
 
     return k;
 }
+
+//2025-12-16 Uppg. 23
+string strangUtanBlanka(const string& str){
+    string resultat = "";
+    for(size_t i=0; i<str.size(); ++i){
+        if(str[i]!=' ')
+            resultat += str[i];
+    }
+    return resultat;
+}
+
+string baklangesstrang(const string& str){
+    string resultat = "";
+    for(size_t i=str.size()-1; i<str.size(); --i){
+        resultat += str[i];
+    }
+    return resultat;
+}
+
+struct Person{
+    string m_namn;
+    int m_alder;
+};
+
+bool arLika(const Person& a, const Person& b){
+    Person v = a;
+    Person k = a;
+
+    if(v.m_namn == k.m_namn && v.m_alder == k.m_alder){
+        return true;
+    }else return false;
+}
+
+void testaBaklanges(const string& str){
+    cout << baklangesstrang(" hej snopp ") << endl;
+}
+
+//2026-06-09
+double f(double x){
+    double fx=0;
+    fx = 5*(x*x*x)+3*(x*x)+4*x+7;
+    return fx;
+}
